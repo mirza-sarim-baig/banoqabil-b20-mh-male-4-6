@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Dashboard</h1>
+    <script>
+      printName();
+      let loggedInUser = localStorage.getItem("loggedInUser");
+      if (!loggedInUser) {
+        window.location.href = "index.html";
+      }
+
+      //   console.log("1. Starting app...");
+
+      //   const brokenJson = '{ name: "Ali" }'; // Missing quotes around key
+      //   const user = JSON.parse(brokenJson); // Throws Uncaught SyntaxError
+
+      //   // This line will NEVER run
+      //   console.log("2. App finished successfully.");
+
+      //   console.log("1. Starting app...");
+
+      //   try {
+      //     const brokenJson = '{ name: "Ali" }';
+      //     const user = JSON.parse(brokenJson); // Fails here and jumps to catch
+      //     console.log(user.name);
+      //   } catch (error) {
+      //     // Handles the failure safely
+      //     console.error("2. Could not parse JSON:", error.message);
+      //   }
+
+      //   // This line STILL runs
+      //   console.log("3. App finished successfully.");
+
+      //   console.log("hello 1");
+      //   console.log("hello 2");
+      //   try {
+      //     console.log(hello3);
+      //   } catch (error) {
+      //     console.log(error);
+      //   }
+      //   console.log("hello 4");
+
+      function printName() {
+        console.log("hello");
+      }
+
+      console.log(score); // Output: undefined
+      var score = 100;
+      console.log(score); // Output: 100
+    </script>
+  </body>
+</html>

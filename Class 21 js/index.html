@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>JS Login redirections</h1>
+    <button id="loginBtn" onclick="loginFunc()">Log me in</button>
+    <script>
+      let loggedInUser = localStorage.getItem("loggedInUser");
+      if (loggedInUser) {
+        window.location.href = "dashboard.html";
+      }
+
+      let user = {
+        id: 1,
+        name: "sarim",
+        email: "sarim@gmail.com",
+      };
+
+      const loginFunc = () => {
+        localStorage.setItem("loggedInUser", JSON.stringify(user));
+        window.location.href = "dashboard.html";
+      };
+    </script>
+  </body>
+</html>
